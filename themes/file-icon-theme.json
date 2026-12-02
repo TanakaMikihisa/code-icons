@@ -1582,6 +1582,18 @@
     "_claude": {
       "iconPath": "../assets/claude-sm.png"
     },
+    "_projects": {
+      "iconPath": "../assets/projects-sm.png"
+    },
+    "_subprojects": {
+      "iconPath": "../assets/subprojects-sm.png"
+    },
+    "_results": {
+      "iconPath": "../assets/results-sm.png"
+    },
+    "_reports": {
+      "iconPath": "../assets/reports-sm.png"
+    },
     "_docs": {
       "iconPath": "../assets/docs-sm.png"
     },
@@ -2614,12 +2626,17 @@
   },
   "version": "https://github.com/jesseweed/seti-ui/commit/2d6c5e68b4ded73c92dac291845ee44e1182d511",
   "folderNames": {
+    "projects": "_projects",
+    "subprojects": "_subprojects",
+    "results": "_results",
+    "reports": "_reports",
     ".cursor": "_cursor",
     ".vscode": "_vscode_custom",
     ".vscode-test": "_vscode_custom",
     ".codex": "_codex",
     ".claude": "_claude",
     ".agent": "_agent",
+    ".agents": "_agent",
     ".github": "_git",
     ".venv": "_venv_custom",
     "venv": "_venv_custom",
@@ -2630,6 +2647,7 @@
     "skills": "_skill_custom",
     "private": "_private",
     "docs": "_docs",
+    "reference": "_docs",
     "note": "_docs",
     "assets": "_camera_custom",
     "asset": "_camera_custom",
@@ -2728,12 +2746,17 @@
     "archives": "_box_custom"
   },
   "folderNamesExpanded": {
+    "projects": "_projects",
+    "subprojects": "_subprojects",
+    "results": "_results",
+    "reports": "_reports",
     ".cursor": "_cursor",
     ".vscode": "_vscode_custom",
     ".vscode-test": "_vscode_custom",
     ".codex": "_codex",
     ".claude": "_claude",
     ".agent": "_agent",
+    ".agents": "_agent",
     ".github": "_git",
     ".venv": "_venv_custom",
     "venv": "_venv_custom",
@@ -2744,6 +2767,7 @@
     "skills": "_skill_custom",
     "private": "_private",
     "docs": "_docs",
+    "reference": "_docs",
     "note": "_docs",
     "assets": "_camera_custom",
     "asset": "_camera_custom",
@@ -2842,7 +2866,12 @@
     "archives": "_box_custom"
   },
   "rootFolderNames": {
+    "projects": "_projects",
+    "subprojects": "_subprojects",
+    "results": "_results",
+    "reports": "_reports",
     ".agent": "_agent",
+    ".agents": "_agent",
     ".vscode": "_vscode_custom",
     ".vscode-test": "_vscode_custom",
     ".github": "_git",
@@ -2949,7 +2978,12 @@
     "archives": "_box_custom"
   },
   "rootFolderNamesExpanded": {
+    "projects": "_projects",
+    "subprojects": "_subprojects",
+    "results": "_results",
+    "reports": "_reports",
     ".agent": "_agent",
+    ".agents": "_agent",
     ".vscode": "_vscode_custom",
     ".vscode-test": "_vscode_custom",
     ".github": "_git",

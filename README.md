@@ -5,6 +5,11 @@
 Code Icons is a file icon theme for Visual Studio Code / Cursor.
 It keeps the default Seti coverage and adds custom icons for common project files and folders.
 
+## What’s New in 1.2.0
+
+- Added folder icons for `projects`, `subprojects`, `results`, and `reports`.
+- Added the existing agent and documentation icons to `.agents` and `reference` respectively.
+
 ## How To Use
 
 1. Install this extension.
