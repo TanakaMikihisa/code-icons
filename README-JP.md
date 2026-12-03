@@ -17,6 +17,8 @@ Seti の既存カバレッジを活かしつつ、よく使うファイル名・
 
 | `.cursor` フォルダ / `.cursorignore` ファイル | `.claude` フォルダ / `CLAUDE.md` ファイル | `.codex` フォルダ |
 | --- | --- | --- |
+| `project` / `projects` | `subproject` / `subprojects` | `report` / `reports` |
+| ![projects](assets/projects-sm.png) | ![subprojects](assets/subprojects-sm.png) | ![reports](assets/reports-sm.png) |
 | ![cursor](assets/cursor-sm.png) | ![claude](assets/claude-sm.png) | ![codex](assets/codex-sm.png) |
 | `.agent` フォルダ | `config.json` ファイル | `docs` / `note` フォルダ |
 | ![agent](assets/agent-sm.png) | ![config](assets/config-sm.png) | ![docs](assets/docs-sm.png) |

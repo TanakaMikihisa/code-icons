@@ -2,7 +2,7 @@
   "name": "code-icon",
   "displayName": "Code Icon",
   "description": "Provides unique file and folder icons",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "publisher": "tanakamikihisa",
   "license": "MIT",
   "icon": "assets/icon-sm.png",

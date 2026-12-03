@@ -5,6 +5,11 @@
 Code Icons is a file icon theme for Visual Studio Code / Cursor.
 It keeps the default Seti coverage and adds custom icons for common project files and folders.
 
+## What’s New in 1.2.1
+
+- Updated the subproject folder icon.
+- Added support for the singular folder names `project`, `subproject`, and `report`.
+
 ## What’s New in 1.2.0
 
 - Added folder icons for `projects`, `subprojects`, `results`, and `reports`.
@@ -21,6 +26,8 @@ It keeps the default Seti coverage and adds custom icons for common project file
 
 | `.cursor` folder / `.cursorignore` file | `.claude` folder / `CLAUDE.md` file | `.codex` folder |
 | --- | --- | --- |
+| `project` / `projects` | `subproject` / `subprojects` | `report` / `reports` |
+| ![projects](assets/projects-sm.png) | ![subprojects](assets/subprojects-sm.png) | ![reports](assets/reports-sm.png) |
 | ![cursor](assets/cursor-sm.png) | ![claude](assets/claude-sm.png) | ![codex](assets/codex-sm.png) |
 | `.agent` folder | `config.json` file | `docs` / `note` folders |
 | ![agent](assets/agent-sm.png) | ![config](assets/config-sm.png) | ![docs](assets/docs-sm.png) |

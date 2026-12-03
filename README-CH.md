@@ -16,6 +16,8 @@ Code Icons 是一个用于 Visual Studio Code / Cursor 的文件图标主题。
 
 | `.cursor` folder / `.cursorignore` file | `.claude` folder / `CLAUDE.md` file | `.codex` folder |
 | --- | --- | --- |
+| `project` / `projects` | `subproject` / `subprojects` | `report` / `reports` |
+| ![projects](assets/projects-sm.png) | ![subprojects](assets/subprojects-sm.png) | ![reports](assets/reports-sm.png) |
 | ![cursor](assets/cursor-sm.png) | ![claude](assets/claude-sm.png) | ![codex](assets/codex-sm.png) |
 | `.agent` folder | `config.json` file | `docs` / `note` 文件夹 |
 | ![agent](assets/agent-sm.png) | ![config](assets/config-sm.png) | ![docs](assets/docs-sm.png) |
